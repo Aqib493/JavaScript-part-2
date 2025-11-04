@@ -1,0 +1,83 @@
+body {
+    background-color: #212121;
+    color: #fff;
+}
+
+.wrapper h1 {
+    background-color: #535353;
+    color: #ffffff;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 900;
+    padding: 1rem;
+    margin: 1rem;
+    text-align: center;
+}
+
+.wrapper p {
+    color: #ffffff;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 100;
+    font-size: 1.5rem;
+    padding: 1rem;
+    margin: 2rem;
+    text-align: center;
+}
+
+.wrapper span {
+    color: #ffffff;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 100;
+    font-size: 1.5rem;
+    padding: 1rem;
+    margin: 2rem;
+    padding-left: 21rem;
+
+}
+
+.form {
+    margin: 5rem;
+}
+
+#guess {
+    color: #ffffff;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: 2rem;
+    font-weight: 900;
+    font-size: 3rem;
+    padding: 5rem;
+    margin-left: 16.5rem;
+}
+
+.guessField {
+    color: #000000;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 100;
+    font-size: 1.5rem;
+    padding: 1rem;
+    margin: 2rem;
+    margin-left: 25rem;
+    text-align: center;
+    border: none;
+}
+
+.guessSubmit {
+    color: #080808;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: 2rem;
+    font-weight: 900;
+    font-size: 1rem;
+    padding: 1rem;
+    text-align: center;
+    margin-left: 31rem;
+    outline: none;
+}
+.resultParas p{
+   color: #ffffff;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 100;
+    font-size: 1.5rem;
+    padding: 1rem;
+    margin: 2rem;
+    margin-left: -5rem;
+    text-align: center;
+}
